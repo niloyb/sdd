@@ -1,8 +1,8 @@
 # Synthetic Data Distillation (SDD)
 
 Reference implementation for [*Distillation of Synthetic Data for Time Series
-Foundation Models*](https://arxiv.org/abs/2609.09586), by Niloy Biswas and Noureddine El Karoui. 
-Presented in NeurIPS 2026 Workshop: Foundation Models for Temporal Systems: From Forecasting to World Modeling.
+Foundation Models*](https://arxiv.org/abs/2609.09586) by Niloy Biswas and Noureddine El Karoui. 
+Presented at NeurIPS 2026 Workshop: Foundation Models for Temporal Systems: From Forecasting to World Modeling.
 
 Status Quo pre-training scores a forecast against one realized future. SDD scores
 it against the **conditional law** of the future, which is closed-form for the
