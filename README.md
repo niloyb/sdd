@@ -13,7 +13,7 @@ same gradient in expectation with lower variance, which in turn gives faster con
 
 ```bash
 pip install -r sdd/requirements.txt   # torch, numpy, matplotlib
-python sdd/test_smoke.py          # ~1 min on CPU
+python sdd/test_smoke.py              # ~1 min on CPU
 
 # optional: the paper's architectures (Apache-2.0, Datadog)
 pip install 'toto-ts @ git+https://github.com/DataDog/toto'
@@ -95,7 +95,7 @@ recomputed from the context actually trained on, or the residual stream is mis-s
 ## A small run on CPU
 
 A CPU-only sanity run: the real `toto2` architecture at size `4m` (4.14M params,
-needs `toto-ts` -- see Install), $T = 512$, 10k steps, four seeds. About
+needs `toto-ts` — see Install), $T = 512$, 10k steps, four seeds. About
 35 min per run; each process uses ~750MB at `--batch-size 8`, so run as many in
 parallel as your machine's memory allows (all eight at once needs ~6GB free).
 
