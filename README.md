@@ -7,7 +7,7 @@ Presented at NeurIPS 2026 Workshop: Foundation Models for Temporal Systems: From
 Status Quo pre-training scores a forecast against one realized future. SDD scores
 it against the **conditional law** of the future, which is closed-form for the
 generators used to make synthetic pre-training data. That is a Rao–Blackwellization:
-same gradient in expectation, lower variance, faster convergence.
+same gradient in expectation with lower variance, which in turn gives faster convergence.
 
 ## Install
 
